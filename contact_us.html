@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Grocify</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#0f0e17] text-white font-sans">
+
+  <!-- ✅ Navbar -->
+  <header class="flex justify-between items-center px-8 py-4">
+    <!-- Logo -->
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/ffd60a/bee.png" alt="Logo" class="w-8">
+      <span class="text-2xl font-bold text-yellow-400">grocify</span>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="hidden md:flex space-x-8 text-lg">
+      <a href="index.html" class="hover:text-yellow-400">Home</a>
+      <a href="about.html" class="hover:text-yellow-400">About</a>
+      <a href="#" class="hover:text-yellow-400">Features</a>
+      <a href="contact.html" class="text-yellow-400">Contact</a>
+    </nav>
+
+    <!-- Cart Icon -->
+    <div>
+      <img src="https://img.icons8.com/material-rounded/24/ffffff/shopping-bag.png" alt="Cart" class="w-6">
+    </div>
+  </header>
+
+  <!-- ✅ Hero Section -->
+  <section class="text-center py-16 px-8">
+    <h1 class="text-5xl font-bold mb-4">Get in <span class="text-yellow-400">Touch</span></h1>
+    <p class="text-gray-300 max-w-xl mx-auto">
+      Have questions or feedback? We’d love to hear from you. Fill out the form below or contact us through the details provided.
+    </p>
+  </section>
+
+  <!-- ✅ Contact Section -->
+  <section class="flex flex-col md:flex-row justify-between px-8 md:px-16 lg:px-24 py-16 gap-12">
+    
+    <!-- ✅ Contact Form -->
+    <div class="md:w-1/2 bg-[#1a1a2e] rounded-xl shadow-lg p-8">
+      <h2 class="text-3xl font-semibold mb-6">Send Us a Message</h2>
+      <form action="#" method="POST" class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 rounded-lg bg-[#0f0e17] text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 rounded-lg bg-[#0f0e17] text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+        <textarea rows="5" placeholder="Your Message" class="w-full px-4 py-3 rounded-lg bg-[#0f0e17] text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+        <button type="submit" class="bg-yellow-400 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Send Message</button>
+      </form>
+    </div>
+
+    <!-- ✅ Contact Info -->
+    <div class="md:w-1/2 space-y-8">
+      <h2 class="text-3xl font-semibold mb-6">Contact Information</h2>
+      
+      <div class="flex items-center space-x-4">
+        <img src="https://img.icons8.com/ios-filled/30/ffd60a/email.png" alt="Email">
+        <p class="text-gray-300">support@grocify.com</p>
+      </div>
+      
+      <div class="flex items-center space-x-4">
+        <img src="https://img.icons8.com/ios-filled/30/ffd60a/phone.png" alt="Phone">
+        <p class="text-gray-300">+1 234 567 890</p>
+      </div>
+      
+      <div class="flex items-center space-x-4">
+        <img src="https://img.icons8.com/ios-filled/30/ffd60a/marker.png" alt="Location">
+        <p class="text-gray-300">123 Fresh St, Grocery City, USA</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-[#0f0e17] text-gray-400 py-6 text-center mt-16">
+    <p>&copy; 2025 Grocify. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
